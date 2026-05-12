@@ -611,7 +611,63 @@ footer{background:var(--gd);padding:52px 24px 36px;background-image:repeating-li
   .ht{font-size:2rem}
   .hero-wm{display:none}
 }
-  </style>
+  
+/* ─── FAQ ─── */
+.faq-list{display:flex;flex-direction:column;gap:12px;max-width:760px;margin:0 auto;}
+.faq-item{
+  background:var(--paper);border:1.5px solid var(--line);border-radius:4px;
+  overflow:hidden;transition:border-color .25s;
+}
+.faq-item.open{border-color:var(--g);}
+.faq-q{
+  display:flex;align-items:center;gap:16px;
+  padding:20px 24px;cursor:pointer;
+  font-family:'Shippori Mincho B1',serif;font-weight:700;
+  font-size:.97rem;color:var(--tm);line-height:1.55;
+  list-style:none;user-select:none;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--gp);}
+.faq-item.open .faq-q{background:var(--gp);color:var(--gd);}
+.faq-q-badge{
+  flex-shrink:0;width:28px;height:28px;border-radius:50%;
+  background:var(--g);color:#fff;
+  font-family:'Shippori Mincho B1',serif;font-weight:700;
+  font-size:.78rem;display:flex;align-items:center;justify-content:center;
+  letter-spacing:.05em;
+}
+.faq-item.open .faq-q-badge{background:var(--terra);}
+.faq-q-text{flex:1;}
+.faq-q-icon{
+  flex-shrink:0;width:24px;height:24px;
+  position:relative;margin-left:auto;
+}
+.faq-q-icon::before,.faq-q-icon::after{
+  content:'';position:absolute;background:var(--ts);border-radius:2px;
+  transition:transform .3s,opacity .3s;
+}
+.faq-q-icon::before{width:14px;height:2px;top:50%;left:50%;transform:translate(-50%,-50%);}
+.faq-q-icon::after{width:2px;height:14px;top:50%;left:50%;transform:translate(-50%,-50%);}
+.faq-item.open .faq-q-icon::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0;}
+.faq-a{
+  max-height:0;overflow:hidden;
+  transition:max-height .35s ease,padding .3s ease;
+  padding:0 24px;
+}
+.faq-item.open .faq-a{max-height:400px;padding:0 24px 20px;}
+.faq-a p{
+  font-size:.9rem;color:var(--tm);line-height:1.95;
+  padding:16px 0 0;
+  border-top:1px dashed var(--line);
+}
+.faq-a strong{color:var(--gd);font-weight:700;}
+.faq-a .note{
+  display:inline-block;margin-top:10px;
+  font-size:.78rem;color:var(--ts);
+  padding:4px 10px;background:var(--gp);border-radius:3px;
+}
+
+</style>
 </head>
 <body>
 
@@ -621,9 +677,10 @@ footer{background:var(--gd);padding:52px 24px 36px;background-image:repeating-li
     <a href="#hero" class="logo">アップルーム</a>
     <nav>
       <ul>
-        <li><a href="#about">B型とは</a></li>
+        <li><a href="#about">B型事業所とは</a></li>
         <li><a href="#works">作業内容</a></li>
         <li><a href="#schedule">1日の流れ</a></li>
+        <li><a href="#faq">よくある質問</a></li>
         <li><a href="#access">アクセス</a></li>
         <li class="nc"><a href="#contact">見学・相談</a></li>
       </ul>
@@ -860,12 +917,119 @@ footer{background:var(--gd);padding:52px 24px 36px;background-image:repeating-li
 </section>
 
 
+<!-- FAQ -->
+<section id="faq" class="sec">
+  <div class="si">
+    <div class="sh rv">
+      <span class="shl">FAQ / よくあるご質問</span>
+      <h2 class="sht">はじめての方の<br>疑問にお答えします<span class="undermark"></span></h2><span class="sec-deco">05</span>
+      <div class="shl-line"></div>
+      <p class="sht-sub">利用を検討している方からよくいただく質問をまとめました。ご不明な点はお気軽にお電話ください。</p>
+    </div>
+    <div class="faq-list rv">
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-badge">Q</span>
+          <span class="faq-q-text">障害者手帳を持っていなくても利用できますか？</span>
+          <span class="faq-q-icon"></span>
+        </div>
+        <div class="faq-a">
+          <p><strong>はい、障害者手帳がなくても利用できます。</strong>就労継続支援B型の利用に必要なのは「障害福祉サービス受給者証（受給者証）」です。受給者証は障害者手帳とは別のもので、主治医の診断書・意見書があれば手帳をお持ちでない方も申請できます。まずはお住まいの市区町村の障害福祉課にご相談ください。<br><span class="note">※ うつ病・適応障害・発達障害・統合失調症などで通院中の方も対象になる場合があります</span></p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-badge">Q</span>
+          <span class="faq-q-text">利用料（費用）はかかりますか？</span>
+          <span class="faq-q-icon"></span>
+        </div>
+        <div class="faq-a">
+          <p>就労継続支援B型は、かかった費用の<strong>9割を国・都道府県・市町村が負担</strong>します。利用者の自己負担は最大でも1割ですが、世帯収入に応じて月額上限額が決まります。<br>厚生労働省のデータによると、<strong>利用者の約95%が自己負担0円</strong>で利用しています。ご自身の負担額については、区役所の障害福祉課へお問い合わせください。<br><span class="note">※ 生活保護受給者・市町村民税非課税世帯は自己負担0円</span></p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-badge">Q</span>
+          <span class="faq-q-text">受給者証とは何ですか？どうやって取得しますか？</span>
+          <span class="faq-q-icon"></span>
+        </div>
+        <div class="faq-a">
+          <p>「障害福祉サービス受給者証」とは、就労継続支援B型などの障害福祉サービスを利用するために必要な証明書です。<strong>お住まいの市区町村の障害福祉課の窓口で申請</strong>できます。申請に必要なのは主に①申請書 ②障害や病気を証明する書類（障害者手帳・診断書・意見書など）③印鑑等です。申請から発行まで<strong>通常2週間〜1か月程度</strong>かかります。手続きのサポートはスタッフが行いますので、お気軽にご相談ください。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-badge">Q</span>
+          <span class="faq-q-text">どんな障害・病気がある方が利用できますか？</span>
+          <span class="faq-q-icon"></span>
+        </div>
+        <div class="faq-a">
+          <p>身体障害・知的障害・精神障害・発達障害・難病など、幅広い障害・疾患のある方がご利用いただけます。具体的には以下のような方が対象です。<br>
+          <strong>精神障害：</strong>うつ病、適応障害、統合失調症、不安障害、てんかん、高次脳機能障害 など<br>
+          <strong>発達障害：</strong>ASD（自閉スペクトラム症）、ADHD（注意欠如多動症）、学習障害 など<br>
+          <strong>その他：</strong>身体障害、知的障害、難病 など<br>
+          <span class="note">※ 詳細な利用条件はお住まいの市区町村の判断によります。まずはご相談ください</span></p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-badge">Q</span>
+          <span class="faq-q-text">就労継続支援A型とB型の違いは何ですか？</span>
+          <span class="faq-q-icon"></span>
+        </div>
+        <div class="faq-a">
+          <p>最大の違いは<strong>雇用契約の有無</strong>です。<br><strong>A型</strong>は事業所と雇用契約を結ぶため最低賃金以上の給与が保証されますが、一定の勤務能力・安定性が求められます。<strong>B型</strong>は雇用契約を結ばず、各事業所が定める「工賃」が支払われます。体調や障害の状態に合わせて自分のペースで無理なく利用できるのがB型の特徴です。アップルームでは1時間から利用可能で、通所日数も柔軟に対応しています。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-badge">Q</span>
+          <span class="faq-q-text">工賃（お給料）はいくらもらえますか？</span>
+          <span class="faq-q-icon"></span>
+        </div>
+        <div class="faq-a">
+          <p>アップルームでは<strong>時給500円〜、4時間利用で2,000円〜</strong>の工賃をお支払いしています。工賃は作業内容や時間によって異なります。なお全国平均は月額23,053円（厚生労働省・令和5年度データ）です。工賃は「労働の報酬」ではなく「支援の一環」として位置づけられるため最低賃金法の対象外となりますが、アップルームでは工賃向上に取り組んでいます。<br><span class="note">※ 詳細は見学・相談時にご説明します</span></p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-badge">Q</span>
+          <span class="faq-q-text">週何日・何時間から通えますか？</span>
+          <span class="faq-q-icon"></span>
+        </div>
+        <div class="faq-a">
+          <p>アップルームでは<strong>1日1時間から</strong>ご利用いただけます（利用時間帯：10:00〜17:00内）。通所日数や時間はご自身の体調・生活リズムに合わせて柔軟に設定できます。まずは週2〜3日・数時間からスタートして、徐々に慣れていく方も多くいらっしゃいます。無理のないペースで一緒に考えていきましょう。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-badge">Q</span>
+          <span class="faq-q-text">見学や体験利用はできますか？</span>
+          <span class="faq-q-icon"></span>
+        </div>
+        <div class="faq-a">
+          <p><strong>はい、見学・体験利用は随時受け付けています。</strong>施設の雰囲気や作業内容を実際にご確認いただけます。まずはお電話（052-848-9136）にてご連絡ください。日程を調整のうえ、スタッフが丁寧にご案内します。受給者証をお持ちでない方、手続きが不安な方もお気軽にどうぞ。</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <!-- ACCESS -->
-<section id="access" class="sec">
+<section id="access" class="sec sec-alt">
   <div class="si">
     <div class="sh rv">
       <span class="shl">Access / アクセス</span>
-      <h2 class="sht">新瑞橋駅から<br>徒歩1分<span class="undermark"></span></h2><span class="sec-deco">05</span>
+      <h2 class="sht">新瑞橋駅から<br>徒歩1分<span class="undermark"></span></h2><span class="sec-deco">06</span>
       <div class="shl-line"></div>
     </div>
     <div class="acg">
@@ -950,10 +1114,11 @@ footer{background:var(--gd);padding:52px 24px 36px;background-image:repeating-li
       </address>
     </div>
     <nav class="ft-nav">
-      <a href="#about">B型とは</a>
+      <a href="#about">B型事業所とは</a>
       <a href="#works">作業内容</a>
       <a href="#schedule">1日の流れ</a>
       <a href="#flow">ご利用の流れ</a>
+      <a href="#faq">よくある質問</a>
       <a href="#access">アクセス</a>
       <a href="#contact">お問い合わせ</a>
     </nav>
@@ -1039,6 +1204,16 @@ new IntersectionObserver(e=>{
     if(Math.abs(dx) > 40) goTo(cur + (dx < 0 ? 1 : -1));
   }, {passive:true});
 })();
+
+
+/* ── FAQ toggle ── */
+function toggleFaq(qEl){
+  const item = qEl.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  // 他を閉じる
+  document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+  if(!isOpen) item.classList.add('open');
+}
 
 </script>
 </body>
