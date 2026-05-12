@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>就労継続支援B型 アップルーム | 名古屋市瑞穂区</title>
+  <meta name="description" content="名古屋市瑞穂区の就労継続支援B型事業所アップルームです。地下鉄名城線「新瑞橋駅」から徒歩1分。軽作業・梱包・内職作業など、あなたのペースで無理なく働ける環境を整えています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@300;400;700;900&family=Shippori+Mincho+B1:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+/* ─── RESET ─── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:'Noto Sans JP',sans-serif;font-weight:400;
+  color:var(--tm);background:var(--paper);line-height:1.85;
+  background-image:radial-gradient(circle,rgba(46,135,164,.12) 1px,transparent 1px);
+  background-size:22px 22px;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+
+/* ─── VARIABLES ─── */
+:root{
+  /* ─ Sky & Sunrise palette ─ */
+  --g:        #2e87a4;     /* clear sky teal – 空・前進 */
+  --gd:       #1a5f7a;     /* deep teal – 深い空 */
+  --gl:       #7dc8e0;     /* light sky blue */
+  --gp:       #e3f4fa;     /* palest sky */
+  --terra:    #f07545;     /* sunrise coral – 朝日・温かさ */
+  --terral:   #fdeadf;     /* light peach */
+  --kraft:    #8abdd8;     /* soft sky blue */
+  --kraftl:   #d6ecf5;     /* lightest sky */
+  --paper:    #fafcfe;     /* barely-blue white – 清潔 */
+  --paper2:   #edf6fb;     /* soft sky tint */
+  --fold:     #5a9ab5;     /* mid teal */
+  --line:     #cce5f0;     /* light blue rule */
+  --tm:       #1e3a4a;     /* deep teal-black text */
+  --ts:       #6a8fa0;     /* muted teal text */
+  --mw:       980px;
+  --mws:      680px;
+}
+
+/* ─── HEADER ─── */
+#hd{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  background:rgba(250,246,238,.98);border-bottom:2px dashed var(--line);
+  transition:box-shadow .3s;
+}
+#hd.sc{box-shadow:0 2px 18px rgba(0,0,0,.07)}
+.hd-in{
+  max-width:var(--mw);margin:0 auto;padding:0 24px;
+  height:64px;display:flex;align-items:center;justify-content:space-between;
+}
+.logo{
+  font-family:'Noto Serif JP',serif;font-weight:700;font-size:1.15rem;
+  color:var(--gd);text-decoration:none;letter-spacing:.05em;font-size:1.2rem;
+}
+.logo em{font-style:normal;color:var(--g)}
+nav ul{display:flex;gap:28px;align-items:center;list-style:none}
+nav a{
+  font-size:.8rem;font-weight:500;color:var(--tm);text-decoration:none;
+  letter-spacing:.1em;transition:color .2s;
+}
+nav a:hover{color:var(--g)}
+nav .nc a{
+  background:var(--terra);color:#fff !important;
+  padding:7px 20px;border-radius:3px;font-weight:700;
+  letter-spacing:.12em;transition:background .2s;font-size:.72rem;
+  text-transform:uppercase;border:2px solid var(--terra);
+}
+nav .nc a:hover{background:var(--gd);border-color:var(--gd)}
+
+/* ─── HERO ─── */
+/* ─── HERO: typography-first ─── */
+#hero{
+  position:relative;
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  overflow:hidden;
+  background:linear-gradient(135deg,#f5fbfe 0%,var(--paper2) 100%);
+}
+/* ruled lines on hero bg */
+#hero::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(46,135,164,.08) 39px,rgba(46,135,164,.08) 40px);
+}
+/* giant watermark "あす" */
+.hero-wm{
+  position:absolute;right:-4vw;top:50%;transform:translateY(-50%);
+  font-family:'Shippori Mincho B1',sans-serif;font-weight:900;
+  font-size:clamp(14rem,28vw,26rem);line-height:.85;
+  color:var(--gd);opacity:.055;
+  pointer-events:none;user-select:none;letter-spacing:-.05em;
+  white-space:nowrap;
+}
+/* left: text content */
+.hin{
+  position:relative;z-index:2;
+  padding:120px 48px 100px 48px;
+  display:flex;flex-direction:column;justify-content:center;
+}
+.he{
+  font-size:.68rem;font-weight:700;letter-spacing:.28em;
+  color:var(--terra);margin-bottom:20px;display:inline-flex;align-items:center;gap:10px;
+  text-transform:uppercase;
+  padding:3px 10px;border:1.5px solid var(--terra);border-radius:2px;
+  align-self:flex-start;
+}
+.ht{
+  font-family:'Shippori Mincho B1',sans-serif;font-weight:900;
+  font-size:clamp(2.4rem,4.5vw,3.8rem);
+  color:var(--gd);line-height:1.25;margin-bottom:28px;letter-spacing:.02em;
+}
+.ht em{font-style:normal;color:var(--terra);display:block;}
+.hd2{
+  font-size:.97rem;color:var(--tm);
+  line-height:2;max-width:420px;margin-bottom:36px;font-weight:400;
+}
+.hact{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 28px;font-size:.85rem;font-weight:900;
+  letter-spacing:.1em;border-radius:3px;text-decoration:none;transition:all .2s;
+  text-transform:uppercase;
+}
+.btn-g{background:var(--terra);color:#fff;border-radius:3px;box-shadow:3px 3px 0 #c0522a;}
+.btn-g:hover{background:#a04e2f;box-shadow:4px 4px 0 #c0522a;transform:translate(-1px,-1px)}
+.btn-o{color:var(--gd);border:2px solid var(--gd);border-radius:3px;}
+.btn-o:hover{background:var(--gd);color:#fff;}
+
+/* right: decorative typographic panel */
+.hero-right{
+  position:relative;z-index:2;
+  height:100%;min-height:100vh;
+  display:flex;align-items:center;justify-content:center;
+  /*
+   * ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   * 右パネル背景画像の差し替えはここ1行だけ変更
+   *   例) background-image: url('images/right.jpg');
+   * ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   */
+  background-image: url('https://images.unsplash.com/photo-1751594854683-15e2c93ab8d9?auto=format&fit=crop&w=1200&q=80');
+  /* 青空フリー素材: Today'z Capture on Unsplash (Unsplash License) */
+  background-size: cover;
+  background-position: center;
+  /* 画像未設定時のフォールバック（グラデーション） */
+  background-color: var(--gd);
+  clip-path:polygon(8% 0,100% 0,100% 100%,0% 100%);
+  padding:80px 48px 80px 80px;
+}
+/* 画像使用時: テキストの視認性を保つオーバーレイ */
+.hero-right::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(160deg,rgba(26,95,122,.75) 0%,rgba(30,112,144,.6) 100%);
+  clip-path:inherit;
+  z-index:0;
+}
+.hero-right-inner{
+  position:relative;z-index:1;
+}
+.hero-right-inner{text-align:left;}
+/* Large decorative katakana stack */
+.hero-kana{
+  font-family:'Shippori Mincho B1',sans-serif;font-weight:900;
+  writing-mode:vertical-rl;
+  font-size:clamp(3rem,5.5vw,5rem);
+  color:rgba(255,255,255,.12);
+  letter-spacing:.15em;line-height:1;
+  position:absolute;right:32px;top:50%;transform:translateY(-50%);
+  user-select:none;pointer-events:none;
+}
+/* Stamp-style label block */
+.hero-stamp{
+  display:inline-block;
+  border:3px solid rgba(255,255,255,.6);
+  border-radius:4px;
+  padding:13px 24px;
+  color:rgba(255,255,255,.6);
+  font-family:'Shippori Mincho B1',sans-serif;
+  font-size:.82rem;font-weight:700;letter-spacing:.22em;
+  text-transform:uppercase;margin-bottom:36px;
+  position:relative;
+}
+.hero-stamp::before{
+  content:'';position:absolute;inset:3px;
+  border:1px solid rgba(255,255,255,.2);border-radius:2px;
+}
+/* Big white stat numbers */
+.hero-stats{
+  display:flex;flex-direction:column;gap:28px;
+}
+.hero-stat{
+  border-left:4px solid var(--terra);padding-left:20px;
+}
+.hero-stat-num{
+  font-family:'Shippori Mincho B1',sans-serif;font-weight:900;
+  font-size:3.6rem;color:#fff;line-height:1;letter-spacing:-.02em;
+  margin-bottom:5px;
+}
+.hero-stat-num span{font-size:1.3rem;font-weight:500;opacity:.85;margin-left:4px}
+.hero-stat-label{
+  font-size:.9rem;color:rgba(255,255,255,.72);letter-spacing:.12em;
+}
+
+/* bottom info bar */
+.hbar{
+  position:relative;
+  margin-top:36px;
+  margin-left:-48px;
+  margin-right:-48px;
+  margin-bottom:-100px;
+  background:rgba(235,248,254,.9);
+  border-top:2px dashed var(--line);
+}
+.hbar-in{
+  padding:14px 48px;
+  display:flex;flex-direction:column;gap:6px;
+}
+.hbi{
+  display:flex;align-items:center;gap:8px;
+  color:var(--ts);font-size:.75rem;
+}
+.hbi svg{flex-shrink:0;opacity:.6;color:var(--terra)}
+
+/* ─── SECTION ─── */
+.sec{
+  padding:96px 24px;border-bottom:1px solid var(--line);
+  position:relative;overflow:hidden;background:var(--paper);
+}
+.sec::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(0deg,transparent,transparent 27px,rgba(46,135,164,.05) 27px,rgba(46,135,164,.05) 28px);
+}
+.sec:last-of-type{border-bottom:none}
+.sec-alt{background:var(--paper2)}
+.sec-dk{background:linear-gradient(135deg,var(--gd) 0%,#16506a 100%);color:#fff;border-bottom:none}
+.si{max-width:var(--mw);margin:0 auto}
+.sis{max-width:var(--mws);margin:0 auto}
+
+/* section heading */
+.sh{margin-bottom:64px;position:relative}
+.shl{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:.65rem;font-weight:900;letter-spacing:.28em;
+  color:var(--terra);text-transform:uppercase;margin-bottom:14px;
+  padding:3px 10px;border:1.5px solid var(--terra);border-radius:2px;
+  position:relative;
+}
+.shl::after{
+  content:'';position:absolute;inset:0;
+  background:var(--terra);opacity:.06;border-radius:2px;
+}
+.sec-dk .shl{color:#f5b89a;border-color:#f5b89a}
+.sec-dk .shl::after{background:#f5b89a}
+.sht{
+  font-family:'Shippori Mincho B1',sans-serif;font-weight:900;
+  font-size:clamp(1.75rem,3.8vw,2.6rem);line-height:1.3;letter-spacing:.02em;
+  position:relative;display:inline-block;
+}
+.sht .undermark{
+  display:block;width:100%;height:6px;
+  background:linear-gradient(90deg,var(--terra) 0%,transparent 100%);
+  border-radius:3px;margin-top:4px;opacity:.35;
+}
+.sec-dk .sht{color:#fff}
+.shl-line{display:none}
+.sht-sub{
+  margin-top:20px;font-size:.94rem;color:var(--tm);
+  line-height:2;max-width:540px;
+}
+.sec-dk .sht-sub{color:rgba(255,255,255,.72)}
+/* Large decorative section number */
+.sec-deco{
+  position:absolute;right:24px;top:-8px;
+  font-family:'Noto Serif JP',serif;font-weight:900;
+  font-size:5.5rem;line-height:1;letter-spacing:-.04em;
+  color:var(--terra);opacity:.07;pointer-events:none;
+  user-select:none;transform:rotate(8deg);
+}
+.sec-dk .sec-deco{color:#fff;opacity:.07}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+.rv.on{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}
+.d3{transition-delay:.3s}.d4{transition-delay:.4s}.d5{transition-delay:.5s}
+
+/* ─── ABOUT ─── */
+.ab-lead{
+  font-family:'Shippori Mincho B1',sans-serif;
+  font-size:clamp(1.1rem,2.4vw,1.32rem);font-weight:500;
+  line-height:2.1;color:var(--tm);margin-bottom:40px;
+  padding:16px 20px;border-left:4px solid var(--terra);
+  background:var(--terral);border-radius:0 4px 4px 0;
+}
+.ab-sp{
+  display:grid;grid-template-columns:1fr 1fr;gap:64px;
+  align-items:center;margin-top:48px;
+}
+.ab-img{border-radius:3px;overflow:hidden;aspect-ratio:4/3;box-shadow:8px 8px 0 var(--kraftl),12px 12px 0 var(--line);transform:rotate(-1.5deg)}
+.ab-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ab-img:hover img{transform:scale(1.03)}
+.ab-bd p{font-size:.93rem;color:var(--tm);line-height:2.1;margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tag{
+  font-size:.72rem;font-weight:700;letter-spacing:.08em;
+  padding:4px 14px;border-radius:2px;
+  background:var(--paper);color:var(--gd);border:1px solid var(--kraft);
+  transition:all .2s;position:relative;
+}
+/* Sticker hole on left */
+.tag::before{
+  content:'';display:inline-block;width:6px;height:6px;
+  border-radius:50%;background:var(--kraftl);
+  border:1px solid var(--line);margin-right:6px;vertical-align:middle;
+}
+.tag:nth-child(3n+2){background:var(--terral);color:#7a3520;border-color:var(--terra);}
+.tag:nth-child(3n+3){background:var(--gp);color:var(--gd);border-color:var(--g);}
+
+/* ─── WORKS (4-column horizontal cards) ─── */
+.wc-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,auto);grid-auto-flow:column;gap:20px;
+}
+.wc{
+  background:var(--kraftl);border:1.5px solid var(--kraft);border-radius:4px;
+  padding:0;display:flex;flex-direction:column;
+  position:relative;overflow:hidden;
+  transition:transform .25s,box-shadow .25s;
+  box-shadow:2px 2px 0 var(--kraft);
+}
+/* Envelope flap top triangle */
+.wc::after{
+  content:'';position:absolute;top:0;right:0;
+  width:0;height:0;
+  border-style:solid;border-width:0 40px 40px 0;
+  border-color:transparent var(--kraft) transparent transparent;
+  transition:border-width .2s;
+}
+.wc:hover{transform:translateY(-4px);box-shadow:4px 4px 0 var(--fold)}
+.wc:hover::after{border-width:0 52px 52px 0}
+/* Perforated left edge */
+.wc::before{
+  content:'';position:absolute;top:0;left:0;bottom:0;width:16px;
+  border-right:2px dashed var(--kraft);
+  background:var(--paper2);
+  z-index:1;
+}
+.wc-body{padding:20px 22px 20px 32px;flex:1;display:flex;flex-direction:column}
+.wc-num{
+  font-family:'Noto Serif JP',serif;font-weight:900;
+  font-size:2rem;color:var(--terra);opacity:.15;line-height:1;
+  margin-bottom:8px;letter-spacing:-.04em;
+}
+.wi-tag{
+  font-size:.62rem;font-weight:900;letter-spacing:.2em;
+  color:var(--paper);text-transform:uppercase;display:inline-block;
+  margin-bottom:12px;
+  background:var(--g);padding:2px 10px;border-radius:2px;
+}
+.wc:nth-child(3) .wi-tag,.wc:nth-child(4) .wi-tag{background:var(--terra)}
+.wi-ttl{
+  font-family:'Shippori Mincho B1',sans-serif;font-weight:900;
+  font-size:1.05rem;color:var(--gd);margin-bottom:8px;line-height:1.4;
+}
+.wi-sub{
+  font-style:italic;font-size:.8rem;color:var(--fold);
+  margin-bottom:0;font-weight:500;line-height:1.55;
+  padding:4px 0;margin-bottom:10px;border-bottom:1px dashed var(--line);
+}
+.wi-bd p{font-size:.86rem;color:var(--tm);line-height:1.8;flex:1}
+.tl-link{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.8rem;font-weight:700;color:var(--g);
+  text-decoration:none;margin-top:18px;letter-spacing:.05em;
+  transition:gap .2s;
+}
+.tl-link:hover{gap:10px}
+@media(max-width:580px){.wc-grid{grid-template-columns:1fr}}
+
+/* ─── SCHEDULE ─── */
+.sch-g{
+  display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;
+}
+.sch-img{border-radius:3px;overflow:hidden;transform:rotate(1.2deg);box-shadow:8px 8px 0 var(--kraftl),9px 9px 0 var(--line)}
+/* ─ Slider ─ */
+.slider{position:relative;border-radius:3px;overflow:hidden;
+  transform:rotate(1.2deg);box-shadow:8px 8px 0 var(--kraftl),9px 9px 0 var(--line);}
+.slider-track{display:flex;transition:transform .45s cubic-bezier(.4,0,.2,1);}
+.slider-track img{
+  width:100%;flex-shrink:0;object-fit:cover;
+  aspect-ratio:4/3;display:block;
+}
+.slider-btn{
+  position:absolute;top:50%;transform:translateY(-50%);
+  background:rgba(255,255,255,.82);border:none;cursor:pointer;
+  width:36px;height:36px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 2px 8px rgba(0,0,0,.15);transition:background .2s;z-index:2;
+  color:var(--gd);
+}
+.slider-btn:hover{background:#fff;}
+.slider-btn.prev{left:10px;}
+.slider-btn.next{right:10px;}
+.slider-dots{
+  position:absolute;bottom:10px;left:50%;transform:translateX(-50%);
+  display:flex;gap:6px;z-index:2;
+}
+.slider-dot{
+  width:8px;height:8px;border-radius:50%;
+  background:rgba(255,255,255,.5);border:none;cursor:pointer;
+  padding:0;transition:background .2s;
+}
+.slider-dot.active{background:#fff;}
+.tl{display:flex;flex-direction:column}
+.tlr{display:grid;grid-template-columns:64px 18px 1fr;gap:0 14px}
+.tlt{
+  font-family:'Noto Serif JP',serif;font-size:.78rem;font-weight:700;color:var(--g);
+  text-align:right;padding:14px 0;line-height:1;letter-spacing:.02em;
+}
+.tltr{display:flex;flex-direction:column;align-items:center}
+.tld{
+  width:13px;height:13px;border-radius:2px;background:var(--g);
+  flex-shrink:0;margin-top:16px;transform:rotate(45deg);
+}
+.tlr.rest .tld{background:var(--terra);border-radius:50%;transform:none}
+.tls{width:2px;background:var(--line);flex:1}
+.tlr:last-child .tls{display:none}
+.tlc{padding:10px 0 20px}
+.tlc h4{font-weight:700;font-size:.9rem;color:#1c1c1c;margin-bottom:3px}
+.tlr.rest .tlc h4{color:var(--terra)}
+.tlc p{font-size:.8rem;color:var(--ts)}
+.wt{width:100%;border-collapse:collapse;margin-top:28px;font-size:.88rem}
+.wt th{
+  text-align:left;font-size:.65rem;font-weight:900;letter-spacing:.2em;
+  color:var(--terra);text-transform:uppercase;padding:4px 6px 10px;
+  border-bottom:2px solid var(--terra);
+  background:var(--terral);
+}
+.wt td{padding:10px 6px;border-bottom:1px dashed var(--line);color:var(--tm)}
+.wt td:last-child{
+  text-align:right;font-weight:700;color:var(--gd);font-size:.98rem;
+}
+.wt td:last-child em{
+  font-style:normal;font-size:1.3rem;color:var(--terra);
+}
+
+/* ─── FLOW ─── */
+.fl{display:flex;flex-direction:column;gap:0}
+.fli{
+  display:grid;grid-template-columns:64px 1fr;gap:20px;
+  align-items:start;padding:24px 0;border-bottom:1px solid var(--line);
+}
+.fli:last-child{border-bottom:none}
+.fli:nth-child(odd){background:transparent}
+.fln{
+  width:48px;height:48px;background:var(--g);border-radius:3px;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;
+  box-shadow:3px 3px 0 var(--gd);
+  transition:transform .25s,box-shadow .25s;
+}
+.fli:hover .fln{transform:rotate(-5deg) scale(1.08);box-shadow:4px 4px 0 var(--gd)}
+.fln span{
+  font-family:'Shippori Mincho B1',sans-serif;font-weight:900;font-size:1.05rem;color:#fff;letter-spacing:.05em;
+}
+.fli:nth-child(even) .fln{background:var(--terra);box-shadow:3px 3px 0 #c0522a}
+.fli:nth-child(even):hover .fln{box-shadow:4px 4px 0 #c0522a}
+.fli:last-child .fln{background:var(--gd)}
+.flb h4{font-family:'Shippori Mincho B1',sans-serif;font-weight:700;font-size:.93rem;margin-bottom:4px}
+.flb p{font-size:.86rem;color:var(--tm);line-height:1.8}
+
+/* ─── STAFF ─── */
+.st-intro{
+  font-size:.93rem;color:var(--tm);line-height:2;
+  max-width:620px;margin-bottom:52px;
+}
+.stg{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 28px}
+.stc{}
+.sta{
+  width:76px;height:76px;border-radius:50%;overflow:hidden;
+  background:var(--kraftl);margin-bottom:16px;
+  display:flex;align-items:center;justify-content:center;
+  border:2px dashed var(--fold);
+}
+.sta svg{opacity:.45}
+.st-en{font-size:.72rem;letter-spacing:.12em;color:var(--ts);margin-bottom:2px}
+.st-jp{
+  font-family:'Shippori Mincho B1',sans-serif;font-weight:700;
+  font-size:1rem;color:var(--tm);letter-spacing:.05em;
+}
+.st-role{font-size:.78rem;color:var(--g);font-weight:500;margin-bottom:10px}
+.stc{
+  padding:28px 24px;background:var(--paper);border-radius:3px;
+  border-top:3px solid var(--g);transition:transform .2s,box-shadow .2s;
+  box-shadow:2px 2px 0 var(--line);
+  background-image:repeating-linear-gradient(0deg,transparent,transparent 23px,rgba(160,128,96,.1) 23px,rgba(160,128,96,.1) 24px);
+}
+.stc:hover{transform:translateY(-4px);box-shadow:4px 4px 0 var(--kraft)}
+.stc:nth-child(even){border-top-color:var(--terra)}
+.stc p{font-size:.83rem;color:var(--tm);line-height:1.9}
+
+/* ─── ACCESS ─── */
+.acg{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.adt{
+  font-size:.63rem;font-weight:900;letter-spacing:.2em;
+  color:var(--paper);text-transform:uppercase;margin:24px 0 5px;
+  background:var(--g);display:inline-block;padding:2px 8px;border-radius:2px;
+}
+.adt:first-child{margin-top:0}
+.add{font-size:.93rem;color:#1c1c1c;line-height:1.85}
+.add a{text-decoration:none;color:var(--g);font-weight:700}
+.mapw{border-radius:3px;overflow:hidden;box-shadow:4px 4px 0 var(--kraft)}
+.mapw iframe{display:block;width:100%;height:360px;border:none}
+
+/* ─── CONTACT ─── */
+.ctb{
+  display:grid;grid-template-columns:1fr 1px 1fr;gap:56px;
+  align-items:start;margin-top:52px;
+}
+.ct-dv{background:rgba(255,255,255,.15)}
+.cbox h3{
+  font-family:'Shippori Mincho B1',sans-serif;font-weight:700;
+  font-size:1.15rem;margin-bottom:10px;color:#fff;
+}
+.cbox p{font-size:.87rem;color:rgba(255,255,255,.65);line-height:1.9;margin-bottom:18px}
+.tel-a{
+  font-family:'Shippori Mincho B1',sans-serif;font-weight:700;
+  font-size:2.1rem;color:#f5b89a;text-decoration:none;
+  letter-spacing:.04em;display:block;margin-bottom:5px;
+  transition:opacity .2s;
+}
+.tel-a:hover{opacity:.75}
+.tel-h{font-size:.77rem;color:rgba(255,255,255,.5);letter-spacing:.1em}
+.snsl{display:flex;flex-direction:column;gap:14px;margin-top:4px}
+.snsi{
+  display:flex;align-items:center;gap:13px;text-decoration:none;
+  color:rgba(255,255,255,.78);font-size:.87rem;transition:color .2s;
+}
+.snsi:hover{color:#f5b89a}
+.snic{
+  width:38px;height:38px;border:1px solid rgba(255,255,255,.2);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;transition:border-color .2s;
+}
+.snsi:hover .snic{border-color:#f5b89a}
+
+/* ─── FOOTER ─── */
+footer{background:var(--gd);padding:52px 24px 36px;background-image:repeating-linear-gradient(0deg,transparent,transparent 27px,rgba(255,255,255,.04) 27px,rgba(255,255,255,.04) 28px)}
+.ft-in{
+  max-width:var(--mw);margin:0 auto;
+  display:grid;grid-template-columns:1fr auto;gap:40px;align-items:start;
+  padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:22px;
+}
+.ft-logo{
+  font-family:'Shippori Mincho B1',sans-serif;font-weight:900;
+  font-size:1.1rem;color:#fff;margin-bottom:8px;
+  letter-spacing:.2em;text-transform:uppercase;
+  display:inline-block;padding:4px 14px;border:2px solid rgba(255,255,255,.4);border-radius:3px;
+}
+
+.ft-adr{font-size:.78rem;color:rgba(255,255,255,.45);line-height:1.9}
+.ft-nav{display:flex;flex-direction:column;gap:9px;align-items:flex-end}
+.ft-nav a{
+  font-size:.78rem;color:rgba(255,255,255,.5);text-decoration:none;
+  letter-spacing:.08em;transition:color .2s;
+}
+.ft-nav a:hover{color:rgba(255,255,255,.88)}
+.ft-cp{
+  max-width:var(--mw);margin:0 auto;font-size:.7rem;
+  color:rgba(255,255,255,.28);text-align:center;letter-spacing:.08em;
+}
+
+/* ─── FLOAT BTN ─── */
+#fb{
+  position:fixed;bottom:22px;right:22px;z-index:199;
+  opacity:0;pointer-events:none;transition:opacity .3s;
+  display:flex;flex-direction:column;gap:9px;align-items:flex-end;
+}
+#fb.on{opacity:1;pointer-events:auto}
+.fp{
+  display:flex;align-items:center;gap:8px;background:var(--terra);color:#fff;
+  padding:10px 20px;border-radius:3px;font-size:.8rem;font-weight:900;
+  text-decoration:none;
+  box-shadow:3px 3px 0 #c0522a;
+  transition:all .2s;letter-spacing:.08em;text-transform:uppercase;
+}
+.fp:hover{background:#a04e2f;transform:translate(-1px,-1px);box-shadow:4px 4px 0 #8a3a20}
+.fp.t{background:var(--gd);box-shadow:3px 3px 0 var(--gd)}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:860px){
+  nav li:not(.nc){display:none}
+  #hero{grid-template-columns:1fr;grid-template-rows:auto}
+  .hero-right{clip-path:none;min-height:260px;padding:48px 32px}
+  .hbar{margin-left:-24px;margin-right:-24px;margin-bottom:-32px;}
+  .hin{padding:100px 24px 32px}
+  .ab-sp,.sch-g,.acg{grid-template-columns:1fr;gap:36px}
+  .wi,.wi.rev{grid-template-columns:1fr;direction:ltr}
+  .stg{grid-template-columns:1fr 1fr}
+  .ctb{grid-template-columns:1fr;gap:36px}
+  .ct-dv{display:none}
+  .ft-in{grid-template-columns:1fr}
+  .ft-nav{align-items:flex-start}
+  .sec{padding:68px 20px}
+}
+@media(max-width:540px){
+  .stg{grid-template-columns:1fr}
+  .ht{font-size:2rem}
+  .hero-wm{display:none}
+}
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="hd">
+  <div class="hd-in">
+    <a href="#hero" class="logo">アップルーム</a>
+    <nav>
+      <ul>
+        <li><a href="#about">B型とは</a></li>
+        <li><a href="#works">作業内容</a></li>
+        <li><a href="#schedule">1日の流れ</a></li>
+        <li><a href="#access">アクセス</a></li>
+        <li class="nc"><a href="#contact">見学・相談</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+  <!-- watermark -->
+  <div class="hero-wm" aria-hidden="true">あす</div>
+
+  <!-- left: text -->
+  <div class="hin">
+    <span class="he">就労継続支援 B型 ｜ 名古屋市瑞穂区</span>
+    <h1 class="ht">
+      あなたと目指す、<em>"あす"への一歩</em>
+    </h1>
+    <p class="hd2">アップルームは、障がいのある方が自分らしく「はたらく」ことを一緒に考え、支えていく就労継続支援B型事業所です。</p>
+    <div class="hact">
+      <a href="#contact" class="btn btn-g">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        見学・ご相談
+      </a>
+      <a href="tel:052-848-9136" class="btn btn-o">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l1.14-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        052-848-9136
+      </a>
+    </div>
+    <!-- access info bar (left panel only) -->
+    <div class="hbar">
+      <div class="hbar-in">
+        <div class="hbi">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          名古屋市瑞穂区洲山町２丁目１７番地 新瑞ステーションビル3階
+        </div>
+        <div class="hbi">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          地下鉄名城線「新瑞橋駅」より徒歩1分
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- right: dark decorative panel -->
+  <div class="hero-right">
+
+    <div class="hero-right-inner">
+      <div class="hero-stamp">就労継続支援 B型事業所</div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">1<span>時間〜</span></div>
+          <div class="hero-stat-label">最短利用時間</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">500<span>円〜/h</span></div>
+          <div class="hero-stat-label">工賃（時間給）</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">1<span>分</span></div>
+          <div class="hero-stat-label">新瑞橋駅から徒歩</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="sec">
+  <div class="si">
+    <div class="sh rv">
+      <span class="shl">About / 就労継続支援B型とは</span>
+      <h2 class="sht">「はたらく」ことを、<br>もう一度、自分のものに。<span class="undermark"></span></h2><span class="sec-deco">01</span>
+      <div class="shl-line"></div>
+    </div>
+    <p class="ab-lead rv">
+      就労継続支援B型は、雇用契約を結ばずに、障がいや難病のある方が自分のペースで働くことができる福祉サービスです。アップルームでは、軽作業を通じて「はたらくチカラ」を少しずつ育てていきます。
+    </p>
+    <div class="ab-sp">
+      <div class="ab-img rv">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80" alt="スタッフとの交流" loading="lazy">
+      </div>
+      <div class="ab-bd rv d2">
+        <p>一般就労がすぐには難しい方でも、体調や障がいの特性に合わせて無理なく働くことができます。生産活動（作業）への対価として<strong>工賃</strong>を受け取りながら、将来の就労ステップを一緒に考えていきます。</p>
+        <p>ご利用には<strong>障がい福祉サービス受給者証</strong>が必要です。はじめての方も、スタッフが丁寧にお手伝いします。まずはお気軽にご相談ください。</p>
+        <p>地下鉄「新瑞橋駅」から徒歩1分という好立地で、冬も雨の日も通所しやすい環境です。<strong>1時間からの利用</strong>が可能で、体調の波に合わせた柔軟な働き方ができます。</p>
+        <div class="tags">
+          <span class="tag">雇用契約なし</span>
+          <span class="tag">年齢制限なし</span>
+          <span class="tag">1時間から利用可</span>
+          <span class="tag">未経験でも安心</span>
+          <span class="tag">工賃支給あり</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS -->
+<section id="works" class="sec sec-alt">
+  <div class="si">
+    <div class="sh rv">
+      <span class="shl">Works / 作業内容</span>
+      <h2 class="sht">アップルームで<br>できる仕事<span class="undermark"></span></h2><span class="sec-deco">02</span>
+      <div class="shl-line"></div>
+      <p class="sht-sub">軽作業を中心に、座ったまま取り組める仕事を用意しています。繰り返しの作業が得意な方、丁寧な手作業が得意な方、それぞれの個性に合った仕事があります。</p>
+    </div>
+
+    <div class="wc-grid rv">
+
+      <div class="wc">
+        <div class="wc-body">
+          <div class="wc-num">01</div>
+          <span class="wi-tag">Light Work</span>
+          <h3 class="wi-ttl">封筒・クラフト・梱包</h3>
+          <p class="wi-sub">しっかりと、丁寧に。繰り返しの中に達成感を。</p>
+          <div class="wi-bd"><p>封筒への書類挿入、商品のクラフト包装、梱包テープ貼りなど。同じ動作を丁寧に繰り返すことが得意な方に向いている作業です。座ったまま行えるので体への負担も少なくすみます。</p></div>
+        </div>
+      </div>
+
+      <div class="wc d1">
+        <div class="wc-body">
+          <div class="wc-num">02</div>
+          <span class="wi-tag">Handcraft</span>
+          <h3 class="wi-ttl">布製品の加工・梱包</h3>
+          <p class="wi-sub">手先の器用さを、仕事の力に。</p>
+          <div class="wi-bd"><p>布製品の折りたたみや袋詰め、ラベル貼り、梱包作業。手先の感覚を活かせる内職系の仕事です。スタッフが丁寧に手順を教えるので初めての方でも安心です。</p></div>
+        </div>
+      </div>
+
+      <div class="wc d2">
+        <div class="wc-body">
+          <div class="wc-num">03</div>
+          <span class="wi-tag">Assembly</span>
+          <h3 class="wi-ttl">新聞・広告の折り込み</h3>
+          <p class="wi-sub">手順が決まっているから、見通しを持って取り組める。</p>
+          <div class="wi-bd"><p>チラシや広告の仕分け・折り込み作業です。決まった手順を繰り返すシンプルな仕事なので、ルーティンワークが得意な方に特に向いています。</p></div>
+        </div>
+      </div>
+
+      <div class="wc d3">
+        <div class="wc-body">
+          <div class="wc-num">04</div>
+          <span class="wi-tag">Team Work</span>
+          <h3 class="wi-ttl">ダイレクトメール</h3>
+          <p class="wi-sub">チームで力を合わせ、一つひとつ丁寧に。</p>
+          <div class="wi-bd"><p>DMの封入・封緘・宛名ラベル貼りなど、郵送物の準備作業全般です。複数人で分担しながら進めるため、自然とチームワークが生まれます。</p></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule" class="sec">
+  <div class="si">
+    <div class="sh rv">
+      <span class="shl">Schedule / 1日の流れ</span>
+      <h2 class="sht">毎日のスケジュールと<br>工賃について<span class="undermark"></span></h2><span class="sec-deco">03</span>
+      <div class="shl-line"></div>
+    </div>
+    <div class="sch-g">
+      <div class="slider rv" id="scheduleSlider">
+        <div class="slider-track" id="sliderTrack">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+               alt="作業室の様子 1" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
+               alt="作業室の様子 2" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80"
+               alt="作業室の様子 3" loading="lazy">
+        </div>
+        <button class="slider-btn prev" id="sliderPrev" aria-label="前の画像">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"/>
+          </svg>
+        </button>
+        <button class="slider-btn next" id="sliderNext" aria-label="次の画像">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"/>
+          </svg>
+        </button>
+        <div class="slider-dots" id="sliderDots">
+          <button class="slider-dot active" data-idx="0" aria-label="1枚目"></button>
+          <button class="slider-dot" data-idx="1" aria-label="2枚目"></button>
+          <button class="slider-dot" data-idx="2" aria-label="3枚目"></button>
+        </div>
+      </div>
+      <div class="rv d2">
+        <div class="tl">
+          <div class="tlr"><span class="tlt">10:00</span><div class="tltr"><div class="tld"></div><div class="tls"></div></div><div class="tlc"><h4>朝礼・作業開始</h4><p>体調確認と当日の作業内容を共有してスタート</p></div></div>
+          <div class="tlr rest"><span class="tlt">12:00</span><div class="tltr"><div class="tld"></div><div class="tls"></div></div><div class="tlc"><h4>昼休憩（45分）</h4><p>ゆっくりお昼を食べてリフレッシュ</p></div></div>
+          <div class="tlr"><span class="tlt">12:45</span><div class="tltr"><div class="tld"></div><div class="tls"></div></div><div class="tlc"><h4>午後の作業</h4><p>集中して取り組みます。スタッフが適宜サポート</p></div></div>
+          <div class="tlr rest"><span class="tlt">13:45</span><div class="tltr"><div class="tld"></div><div class="tls"></div></div><div class="tlc"><h4>小休憩（15分）</h4><p>水分補給や軽いストレッチで体を休めます</p></div></div>
+          <div class="tlr"><span class="tlt">14:00</span><div class="tltr"><div class="tld"></div><div class="tls"></div></div><div class="tlc"><h4>再作業開始</h4><p>今日の成果を積み上げていきます</p></div></div>
+          <div class="tlr"><span class="tlt">14:50</span><div class="tltr"><div class="tld"></div><div class="tls"></div></div><div class="tlc"><h4>清掃・終礼</h4><p>みんなで後片付け。今日の振り返り</p></div></div>
+          <div class="tlr"><span class="tlt">15:00</span><div class="tltr"><div class="tld"></div><div class="tls" style="height:0"></div></div><div class="tlc"><h4>終了</h4><p>お疲れさまでした</p></div></div>
+        </div>
+        <table class="wt">
+          <thead><tr><th>工賃</th><th style="text-align:right">金額</th></tr></thead>
+          <tbody>
+            <tr><td>時間給</td><td><em>500</em>円〜</td></tr>
+            <tr><td>1日（4時間）</td><td><em>2,000</em>円〜</td></tr>
+            <tr><td>最短利用時間</td><td>1時間から可</td></tr>
+            <tr><td>利用時間帯</td><td>10:00〜17:00内</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section id="flow" class="sec sec-alt">
+  <div class="si">
+    <div class="sh rv">
+      <span class="shl">How to start / ご利用の流れ</span>
+      <h2 class="sht">はじめての方も安心の<br>5つのステップ<span class="undermark"></span></h2><span class="sec-deco">04</span>
+      <div class="shl-line"></div>
+      <p class="sht-sub">受給者証がない方もご安心ください。手続きの方法から、スタッフが一緒にサポートします。</p>
+    </div>
+    <div class="sis">
+      <div class="fl">
+        <div class="fli rv"><div class="fln"><span>1</span></div><div class="flb"><h4>お問い合わせ・見学予約</h4><p>電話（052-848-9136）からお気軽にご連絡ください。見学は随時受け付けています。</p></div></div>
+        <div class="fli rv d1"><div class="fln"><span>2</span></div><div class="flb"><h4>施設見学・面談</h4><p>実際に施設の雰囲気をご確認いただけます。スタッフとの面談で不安なことや希望を話し合います。</p></div></div>
+        <div class="fli rv d2"><div class="fln"><span>3</span></div><div class="flb"><h4>受給者証の申請</h4><p>お住まいの区役所への申請をサポートします。はじめての方でも分かるよう丁寧にご案内します。</p></div></div>
+        <div class="fli rv d3"><div class="fln"><span>4</span></div><div class="flb"><h4>体験利用</h4><p>実際の作業を体験してみましょう。雰囲気や仕事内容を確かめながら、自分に合うか判断できます。</p></div></div>
+        <div class="fli rv d4"><div class="fln"><span>5</span></div><div class="flb"><h4>ご利用開始</h4><p>個別支援計画を一緒に作成し、あなたのペースでのご利用がスタートします。焦らず、少しずつ前に進みましょう。</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ACCESS -->
+<section id="access" class="sec">
+  <div class="si">
+    <div class="sh rv">
+      <span class="shl">Access / アクセス</span>
+      <h2 class="sht">新瑞橋駅から<br>徒歩1分<span class="undermark"></span></h2><span class="sec-deco">05</span>
+      <div class="shl-line"></div>
+    </div>
+    <div class="acg">
+      <div class="rv">
+        <dl>
+          <dt class="adt">施設名</dt>
+          <dd class="add">就労継続支援B型事業所 アップルーム</dd>
+          <dt class="adt">住所</dt>
+          <dd class="add">〒467-0066<br>愛知県名古屋市瑞穂区洲山町２丁目１７番地<br>新瑞ステーションビル 3階</dd>
+          <dt class="adt">アクセス</dt>
+          <dd class="add">地下鉄名城線「新瑞橋駅」より<strong>徒歩1分</strong><br>冬も雨の日も通所しやすい好立地</dd>
+          <dt class="adt">電話番号</dt>
+          <dd class="add"><a href="tel:052-848-9136">052-848-9136</a></dd>
+          <dt class="adt">受付時間</dt>
+          <dd class="add">9:30〜17:30（定休日除く）</dd>
+          <dt class="adt">利用時間</dt>
+          <dd class="add">10:00〜17:00内 ／ 最短1時間から利用可</dd>
+        </dl>
+      </div>
+      <div class="mapw rv d2">
+        <iframe
+          src="https://maps.google.com/maps?q=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%91%9E%E7%A9%82%E5%8C%BA%E6%B4%B2%E5%B1%B1%E7%94%BA2%E4%B8%81%E7%9B%AE17&output=embed&hl=ja&z=17"
+          width="100%" height="360"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="approom 周辺地図 – 名古屋市瑞穂区洲山町2丁目17番地"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec sec-dk">
+  <div class="si">
+    <div class="sh rv">
+      <span class="shl">Contact / お問い合わせ</span>
+      <h2 class="sht">まずは見学から<br>はじめませんか<span class="undermark"></span></h2>
+      <div class="shl-line"></div>
+      <p class="sht-sub">見学のお申し込みや、ご不明な点はお気軽にどうぞ。スタッフが丁寧にお答えします。受給者証をお持ちでない方もご相談ください。</p>
+    </div>
+    <div class="ctb">
+      <div class="cbox rv">
+        <h3>お電話でのご相談</h3>
+        <p>お気軽にお電話ください。通話内容はスタッフが丁寧に対応します。</p>
+        <a href="tel:052-848-9136" class="tel-a">052-848-9136</a>
+        <span class="tel-h">受付時間 9:30〜17:30（定休日除く）</span>
+      </div>
+      <div class="ct-dv"></div>
+      <div class="cbox rv d2">
+        <h3>見学・SNS・アクセス</h3>
+        <p>施設の雰囲気はInstagramでもご確認いただけます。見学は随時受け付けています。</p>
+        <div class="snsl">
+          <a href="https://www.instagram.com/atsupurumuzhushihuishe" target="_blank" rel="noopener" class="snsi">
+            <div class="snic"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div>
+            Instagram @atsupurumuzhushihuishe
+          </a>
+          <a href="tel:052-848-9136" class="snsi">
+            <div class="snic"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l1.14-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            052-848-9136（見学予約受付）
+          </a>
+          <a href="#access" class="snsi">
+            <div class="snic"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            名古屋市瑞穂区 新瑞橋駅徒歩1分
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-in">
+    <div>
+      <div class="ft-logo">アップルーム</div>
+      <address class="ft-adr" style="font-style:normal">
+        就労継続支援B型事業所 アップルーム<br>
+        〒467-0066 愛知県名古屋市瑞穂区洲山町２丁目１７番地 新瑞ステーションビル3階<br>
+        TEL: 052-848-9136 ／ 受付 9:30〜17:30（定休日除く）
+      </address>
+    </div>
+    <nav class="ft-nav">
+      <a href="#about">B型とは</a>
+      <a href="#works">作業内容</a>
+      <a href="#schedule">1日の流れ</a>
+      <a href="#flow">ご利用の流れ</a>
+      <a href="#access">アクセス</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- FLOAT -->
+<div id="fb">
+  <a href="tel:052-848-9136" class="fp t">
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l1.14-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    電話で相談
+  </a>
+  <a href="#contact" class="fp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    見学を申し込む
+  </a>
+</div>
+
+<script>
+const rv=document.querySelectorAll('.rv');
+new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('on')})},{threshold:.08,rootMargin:'0px 0px -28px 0px'}).observe=function(el){this._obs||(this._obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('on')})},{threshold:.08,rootMargin:'0px 0px -28px 0px'}));this._obs.observe(el)};
+(function(){
+  const io=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('on')})},{threshold:.08,rootMargin:'0px 0px -28px 0px'});
+  rv.forEach(el=>io.observe(el));
+})();
+const hd=document.getElementById('hd');
+const fb=document.getElementById('fb');
+window.addEventListener('scroll',()=>{
+  hd.classList.toggle('sc',scrollY>20);
+  fb.classList.toggle('on',scrollY>500);
+});
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(!t)return;
+    e.preventDefault();
+    window.scrollTo({top:t.getBoundingClientRect().top+scrollY-64,behavior:'smooth'});
+  });
+});
+const navAs=document.querySelectorAll('nav a[href^="#"]');
+new IntersectionObserver(e=>{
+  e.forEach(x=>{
+    if(x.isIntersecting){
+      navAs.forEach(a=>{
+        a.style.color='';
+        if(a.getAttribute('href')==='#'+x.target.id&&!a.closest('.nc'))a.style.color='var(--g)';
+      });
+    }
+  });
+},{threshold:.5}).observe=function(){};
+(function(){
+  const sio=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)navAs.forEach(a=>{a.style.color='';if(a.getAttribute('href')==='#'+x.target.id&&!a.closest('.nc'))a.style.color='var(--g)';})})},{threshold:.5});
+  document.querySelectorAll('section[id]').forEach(s=>sio.observe(s));
+})();
+
+/* ── Slider ── */
+(function(){
+  const track  = document.getElementById('sliderTrack');
+  const prev   = document.getElementById('sliderPrev');
+  const next   = document.getElementById('sliderNext');
+  const dots   = document.querySelectorAll('#sliderDots .slider-dot');
+  let cur = 0;
+  const total = 3;
+
+  function goTo(idx){
+    cur = (idx + total) % total;
+    track.style.transform = 'translateX(-' + (cur * 100) + '%)';
+    dots.forEach((d,i) => d.classList.toggle('active', i === cur));
+  }
+
+  prev.addEventListener('click', () => goTo(cur - 1));
+  next.addEventListener('click', () => goTo(cur + 1));
+  dots.forEach(d => d.addEventListener('click', () => goTo(+d.dataset.idx)));
+
+  /* 自動再生（4秒） */
+  setInterval(() => goTo(cur + 1), 4000);
+
+  /* タッチスワイプ */
+  let tx = 0;
+  track.addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, {passive:true});
+  track.addEventListener('touchend',   e => {
+    const dx = e.changedTouches[0].clientX - tx;
+    if(Math.abs(dx) > 40) goTo(cur + (dx < 0 ? 1 : -1));
+  }, {passive:true});
+})();
+
+</script>
+</body>
+</html>
